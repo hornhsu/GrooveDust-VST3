@@ -1,0 +1,9 @@
+# CMake / Visual Studio build output and fetched JUCE dependencies
+build/
+*.user
+*.suo
+*.sln.docstates
+.vs/
+
+# Local audio measurement assets (not part of source distribution)
+Measurement_Assets/
